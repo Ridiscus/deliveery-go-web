@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delivery Go - Confidentialité & Compte</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --orange: #FF6B00;
+            --ink: #111827;
+            --grey: #6B7280;
+            --bg: #F9FAFB;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--ink);
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 24px;
+            padding: 40px 30px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+        }
+
+        /* HEADER & LOGO */
+        .header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .logo {
+            width: 140px;
+            height: auto;
+            margin-bottom: 15px;
+        }
+
+        .title {
+            font-size: 26px;
+            font-weight: 800;
+            color: var(--ink);
+        }
+
+        .subtitle {
+            font-size: 14px;
+            color: var(--grey);
+            margin-top: 5px;
+        }
+
+        /* BOUTONS NAVIGATION */
+        .nav-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            background-color: #F3F4F6;
+            color: var(--ink);
+            border: none;
+            padding: 14px 24px;
+            border-radius: 14px;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            text-decoration: none;
+        }
+
+        .btn:hover, .btn.active {
+            background-color: var(--orange);
+            color: #ffffff;
+            transform: translateY(-2px);
+        }
+
+        /* SECTIONS CONTENU */
+        .content-section {
+            display: none;
+            animation: fadeIn 0.3s ease-in-out;
+        }
+
+        .content-section.active {
+            display: block;
+        }
+
+        h2 {
+            font-size: 20px;
+            color: var(--ink);
+            margin-bottom: 15px;
+            border-bottom: 2px solid #F3F4F6;
+            padding-bottom: 8px;
+        }
+
+        h3 {
+            font-size: 16px;
+            color: var(--orange);
+            margin: 20px 0 10px 0;
+        }
+
+        p, li {
+            font-size: 14px;
+            color: #4B5563;
+            margin-bottom: 12px;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin-bottom: 15px;
+        }
+
+        .card-alert {
+            background-color: #FFF7ED;
+            border-left: 4px solid var(--orange);
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 12px;
+            color: var(--grey);
+            border-top: 1px solid #F3F4F6;
+            padding-top: 20px;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- EN-TÊTE AVEC LOGO -->
+    <div class="header">
+        <!-- Remplacez le src par l'URL ou le chemin de votre logo -->
+        <img src="logo.png" alt="Delivery Go Logo" class="logo" onerror="this.style.display='none'">
+        <h1 class="title">Delivery Go</h1>
+        <p class="subtitle">Centre d'information & Gestion du compte client</p>
+    </div>
+
+    <!-- BOUTONS DE NAVIGATION -->
+    <div class="nav-buttons">
+        <button class="btn active" onclick="showSection('privacy')">Politique de Confidentialité</button>
+        <button class="btn" onclick="showSection('delete-account')">Suppression de Compte</button>
+    </div>
+
+    <!-- SECTION 1 : POLITIQUE DE CONFIDENTIALITÉ -->
+    <div id="privacy" class="content-section active">
+        <h2>Politique de Confidentialité</h2>
+        <p>Dernière mise à jour : 16 août 2026</p>
+        <p>Chez <strong>Delivery Go</strong>, nous accordons une grande importance à la protection de vos données personnelles. Cette politique explique comment nous collectons, utilisons et protégeons vos informations lors de l'utilisation de notre application mobile de livraison.</p>
+
+        <h3>1. Données Collectées</h3>
+        <ul>
+            <li><strong>Informations de compte :</strong> Nom, numéro de téléphone, adresse e-mail.</li>
+            <li><strong>Données de géolocalisation :</strong> Position exacte pour définir le point de collecte et de livraison de vos colis.</li>
+            <li><strong>Historique d'activité :</strong> Historique des courses, détails des colis envoyés et messages d'assistance.</li>
+        </ul>
+
+        <h3>2. Utilisation de vos Données</h3>
+        <p>Vos informations sont strictement utilisées pour :</p>
+        <ul>
+            <li>Mettre en relation les clients et les livreurs partenaires.</li>
+            <li>Assurer le suivi en temps réel de vos livraisons sur la carte.</li>
+            <li>Permettre la communication directe via le chat de support.</li>
+            <li>Garantir la sécurité des transactions et prévenir la fraude.</li>
+        </ul>
+
+        <h3>3. Partage des Données</h3>
+        <p>Vos données de livraison (nom, adresse, numéro de téléphone) ne sont partagées qu'avec le livreur assigné à votre course afin de mener à bien le service.</p>
+
+        <h3>4. Services Tiers</h3>
+        <p>L'application utilise les services sécurisés de <strong>Google Firebase</strong> (Authentification, Firestore, Notifications Push) et <strong>Google Maps API</strong> pour les services de cartographie.</p>
+    </div>
+
+    <!-- SECTION 2 : SUPPRESSION DE COMPTE -->
+    <div id="delete-account" class="content-section">
+        <h2>Demande de Suppression de Compte</h2>
+        <p>Conformément aux règles de Google Play et aux lois sur la protection des données, vous pouvez demander la suppression définitive de votre compte client et de toutes les données associées.</p>
+
+        <div class="card-alert">
+            <strong>⚠️ Attention :</strong> La suppression de votre compte est irréversible. Vous perdrez l'accès à votre historique de livraison et à vos conversations de support.
+        </div>
+
+        <h3>Option 1 : Depuis l'application mobile</h3>
+        <ol style="padding-left: 20px; font-size: 14px; color: #4B5563;">
+            <li>Ouvrez l'application <strong>Delivery Go</strong>.</li>
+            <li>Accédez à votre <strong>Profil</strong> en cliquant sur votre initiale en haut à gauche.</li>
+            <li>Sélectionnez <strong>Paramètres du compte</strong> puis cliquez sur <strong>Supprimer mon compte</strong>.</li>
+        </ol>
+
+        <h3>Option 2 : Demande par e-mail ou formulaire</h3>
+        <p>Si vous n'avez plus accès à l'application, vous pouvez demander la suppression manuelle de vos données en envoyant un e-mail à notre équipe support :</p>
+        <p>📧 <strong>Contact Support :</strong> <a href="mailto:support@deliverygo.ci" style="color: var(--orange); font-weight: bold;">support@deliverygo.ci</a></p>
+        
+        <p>Veuillez préciser dans votre message :</p>
+        <ul>
+            <li>Le numéro de téléphone associé au compte client.</li>
+            <li>L'adresse e-mail enregistrée.</li>
+        </ul>
+
+        <h3>Données conservées après suppression</h3>
+        <p>Certaines données de transaction (reçus de livraison, historique comptable) peuvent être conservées pendant une durée légale obligatoire pour répondre aux obligations fiscales et comptables en vigueur.</p>
+    </div>
+
+    <div class="footer">
+        &copy; 2026 Delivery Go. Tous droits réservés.
+    </div>
+</div>
+
+<script>
+    function showSection(sectionId) {
+        // Cacher toutes les sections
+        document.querySelectorAll('.content-section').forEach(section => {
+            section.classList.remove('active');
+        });
+
+        // Désactiver tous les boutons
+        document.querySelectorAll('.btn').forEach(btn => {
+            btn.classList.remove('active');
+        });
+
+        // Afficher la section ciblée
+        document.getElementById(sectionId).classList.add('active');
+
+        // Activer le bouton correspondant
+        event.target.classList.add('active');
+    }
+</script>
+
+</body>
+</html>
